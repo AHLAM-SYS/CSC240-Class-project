@@ -10,7 +10,10 @@ CREATE TABLE Children (
 child_id INT PRIMARY KEY AUTO_INCREMENT,
 first_name VARCHAR(50),
 last_name VARCHAR(50),
-date_of_birth DATE
+date_of_birth DATE,
+gender VARCHAR(20),
+allergies VARCHAR(200),
+medications VARCHAR(200)
 );
 
 CREATE TABLE Teachers (
